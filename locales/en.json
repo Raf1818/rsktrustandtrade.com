@@ -7,7 +7,7 @@
     "p1": "RSK Trust & Trade positions itself as a modern, virtual business service provider in international commodity trading. Our corporate philosophy is based on a consistently lean, AI-supported business model: by deliberately forgoing physical representative offices and outdated staffing structures, we keep our overhead costs to a minimum.",
     "p1sub": "We pass this efficiency advantage directly on to our clients – which is why we can offer most of our highly specialized services and compliance support free of charge.",
     "h2": "Our Open-Source Principle for Trading",
-    "p2": "We believe in continuous evolution and collective intelligence..."
+    "p2": "about.p2": "We believe in continuous evolution and collective intelligence: we develop RSK together with our partners and experts. Anyone who wants to get involved is warmly invited to help shape RSK Open Source and contribute their experience. Just write to us at info@rsktrustandtrade.com.",
   },
   "hero": { "h1": "Integrity in Global Trade", "p1": "Discreet compliance support for sovereign buyers and institutions.", "h2": "Expertise & Security", "p2": "Minimizing operational risk through seamless execution." },
   "docs": { "title": "Trade Desk & Compliance", "p1": "Documents available in 8 languages" },
