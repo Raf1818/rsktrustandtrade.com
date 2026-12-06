@@ -7,7 +7,7 @@
     "p1": "RSK Trust & Trade se positionne comme un prestataire de services commerciaux moderne et virtuel dans le commerce international des matières premières. Notre philosophie d'entreprise repose sur un modèle économique résolument allégé et assisté par IA : en renonçant délibérément aux bureaux de représentation physiques et aux structures de personnel obsolètes, nous maintenons nos frais généraux au minimum.",
     "p1sub": "Nous répercutons directement cet avantage d'efficacité sur nos clients – c'est pourquoi nous pouvons proposer gratuitement une grande partie de nos services hautement spécialisés et de nos services de conformité.",
     "h2": "Notre principe open-source pour le commerce",
-    "p2": "Nous croyons en l'évolution continue et l'intelligence collective..."
+    "p2":"about.p2": "Nous croyons à l'évolution continue et à l'intelligence collective : nous développons RSK avec nos partenaires et nos experts. Toute personne souhaitant s'impliquer est cordialement invitée à façonner RSK Open Source et à apporter son expérience. Écrivez-nous à info@rsktrustandtrade.com.",
   },
   "hero": { "h1": "Intégrité dans le commerce mondial", "p1": "Conformité discrète pour les acheteurs souverains et les institutions.", "h2": "Expertise et sécurité", "p2": "Minimisation du risque opérationnel grâce à une exécution fluide." },
   "docs": { "title": "Trade Desk & Compliance", "p1": "Documents disponibles en 8 langues" },
